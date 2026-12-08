@@ -8,6 +8,7 @@ cat <<-'EOF'
 	_malloc
 	_realloc
 	_free
+	_g_free
 	_g_string_free_and_steal
 EOF
 

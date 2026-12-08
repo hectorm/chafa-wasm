@@ -1,6 +1,7 @@
 _malloc
 _realloc
 _free
+_g_free
 _g_string_free_and_steal
 _chafa_canvas_new
 _chafa_canvas_new_similar

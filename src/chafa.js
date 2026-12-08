@@ -453,9 +453,9 @@ Module["imageToAnsi"] = (image, partialConfig, callback) => {
       return;
     }
 
-    let gstrPtr, charPtr;
+    let charPtr;
     try {
-      gstrPtr = Module["_chafa_canvas_print"](canvas, null);
+      const gstrPtr = Module["_chafa_canvas_print"](canvas, null);
       charPtr = Module["_g_string_free_and_steal"](gstrPtr);
 
       const ansi = Module["UTF8ToString"](charPtr);
@@ -463,8 +463,7 @@ Module["imageToAnsi"] = (image, partialConfig, callback) => {
     } catch (error) {
       callback(error, { "ansi": "", "config": config });
     } finally {
-      if (gstrPtr != null) Module["_free"](gstrPtr);
-      if (charPtr != null) Module["_free"](charPtr);
+      if (charPtr != null) Module["_g_free"](charPtr);
     }
   });
 };
