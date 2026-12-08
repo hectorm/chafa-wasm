@@ -47,6 +47,10 @@ Module["decodeImage"] = (image, callback) => {
     "data" in image &&
     image.data instanceof Uint8ClampedArray
   ) {
+    if (image.data.byteLength < image.width * image.height * 4) {
+      callback(new Error("Incomplete RGBA pixel buffer"), emptyImageData);
+      return;
+    }
     callback(null, image);
     return;
   }
