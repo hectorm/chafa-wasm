@@ -10,11 +10,11 @@ An object that contains the Chafa WebAssembly module API.
 
 ## Indexable
 
-\[`x`: `string` \| `number` \| `symbol`\]: `any`
+> \[`x`: `string` \| `number` \| `symbol`\]: `any`
 
 ## Properties
 
-### decodeImage()
+### decodeImage
 
 > **decodeImage**: (`image`, `callback`) => `void`
 
@@ -25,7 +25,7 @@ If an already decoded image is specified, it will be left as is.
 
 ##### image
 
-`ArrayBufferLike` | [`ImageDataLike`](../type-aliases/ImageDataLike.md)
+`ArrayBufferLike` \| [`ImageDataLike`](../type-aliases/ImageDataLike.md)
 
 ##### callback
 
@@ -37,7 +37,7 @@ If an already decoded image is specified, it will be left as is.
 
 ***
 
-### imageToAnsi()
+### imageToAnsi
 
 > **imageToAnsi**: (`image`, `config`, `callback`) => `void`
 
@@ -47,7 +47,7 @@ Converts an image into an ANSI string.
 
 ##### image
 
-`ArrayBufferLike` | [`ImageDataLike`](../type-aliases/ImageDataLike.md)
+`ArrayBufferLike` \| [`ImageDataLike`](../type-aliases/ImageDataLike.md)
 
 ##### config
 
@@ -63,7 +63,7 @@ Converts an image into an ANSI string.
 
 ***
 
-### imageToCanvas()
+### imageToCanvas
 
 > **imageToCanvas**: (`image`, `config`, `callback`) => `void`
 
@@ -73,7 +73,7 @@ Converts an image into a Chafa canvas pointer.
 
 ##### image
 
-`ArrayBufferLike` | [`ImageDataLike`](../type-aliases/ImageDataLike.md)
+`ArrayBufferLike` \| [`ImageDataLike`](../type-aliases/ImageDataLike.md)
 
 ##### config
 
@@ -89,7 +89,7 @@ Converts an image into a Chafa canvas pointer.
 
 ***
 
-### imageToConsoleLogArgs()
+### imageToConsoleLogArgs
 
 > **imageToConsoleLogArgs**: (`image`, `config`, `callback`) => `void`
 
@@ -99,7 +99,7 @@ Converts an image into an array of `console.log` arguments.
 
 ##### image
 
-`ArrayBufferLike` | [`ImageDataLike`](../type-aliases/ImageDataLike.md)
+`ArrayBufferLike` \| [`ImageDataLike`](../type-aliases/ImageDataLike.md)
 
 ##### config
 
@@ -115,7 +115,7 @@ Converts an image into an array of `console.log` arguments.
 
 ***
 
-### imageToHtml()
+### imageToHtml
 
 > **imageToHtml**: (`image`, `config`, `callback`) => `void`
 
@@ -125,7 +125,7 @@ Converts an image into an HTML string.
 
 ##### image
 
-`ArrayBufferLike` | [`ImageDataLike`](../type-aliases/ImageDataLike.md)
+`ArrayBufferLike` \| [`ImageDataLike`](../type-aliases/ImageDataLike.md)
 
 ##### config
 
@@ -141,7 +141,7 @@ Converts an image into an HTML string.
 
 ***
 
-### imageToMatrix()
+### imageToMatrix
 
 > **imageToMatrix**: (`image`, `config`, `callback`) => `void`
 
@@ -151,7 +151,7 @@ Converts an image into a matrix of characters.
 
 ##### image
 
-`ArrayBufferLike` | [`ImageDataLike`](../type-aliases/ImageDataLike.md)
+`ArrayBufferLike` \| [`ImageDataLike`](../type-aliases/ImageDataLike.md)
 
 ##### config
 

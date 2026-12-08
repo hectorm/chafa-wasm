@@ -4,7 +4,7 @@
 
 [chafa-wasm](../README.md) / Callback
 
-# Type Alias: Callback()\<T\>
+# Type Alias: Callback\<T\>
 
 > **Callback**\<`T`\> = (`error`, `data`) => `void`
 

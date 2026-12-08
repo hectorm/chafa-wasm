@@ -16,6 +16,8 @@ A factory function that returns a promise that resolves to a ChafaModule object.
 
 ### moduleArg?
 
+\{\[`x`: `string` \| `number` \| `symbol`\]: `any`; \}
+
 ## Returns
 
 `Promise`\<[`ChafaModule`](ChafaModule.md)\>

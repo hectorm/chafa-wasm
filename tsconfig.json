@@ -8,6 +8,7 @@
     "checkJs": true,
     "target": "ESNext",
     "module": "NodeNext",
+    "types": ["node", "bun"],
     "strict": true,
     "noUnusedLocals": true
   }

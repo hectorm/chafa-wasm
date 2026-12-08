@@ -10,7 +10,7 @@
 
 ## Indexable
 
-\[`x`: `string` \| `number` \| `symbol`\]: `any`
+> \[`x`: `string` \| `number` \| `symbol`\]: `any`
 
 ## Properties
 
