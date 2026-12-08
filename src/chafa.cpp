@@ -74,6 +74,7 @@ ImageDataLike decode_jpeg(std::string bytes) {
     jerr.error_exit = [](j_common_ptr cinfo) {
       char msg[JMSG_LENGTH_MAX];
       (*cinfo->err->format_message)(cinfo, msg);
+      jpeg_destroy(cinfo);
       throw std::runtime_error(msg);
     };
 
